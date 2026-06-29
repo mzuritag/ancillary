@@ -1,0 +1,789 @@
+
+================================================================================
+DÍA 0: 2025-07-01
+
+-----------------------------------------------------------
+SoC inicial: 0.5000
+E inicial: 200.00 MWh
+
+Perfil DA:
+  E[0] = 200.00 MWh
+  E[1] = 200.00 MWh
+  E[2] = 200.00 MWh
+  E[3] = 200.00 MWh
+  E[4] = 200.00 MWh
+  E[5] = 200.00 MWh
+  E[6] = 145.15 MWh
+  E[7] = 145.15 MWh
+  E[8] = 145.15 MWh
+  E[9] = 145.15 MWh
+  E[10] = 145.15 MWh
+  E[11] = 145.15 MWh
+  E[12] = 145.15 MWh
+  E[13] = 240.25 MWh
+  E[14] = 264.90 MWh
+  E[15] = 264.90 MWh
+  E[16] = 264.90 MWh
+  E[17] = 264.90 MWh
+  E[18] = 264.90 MWh
+  E[19] = 264.90 MWh
+  E[20] = 264.90 MWh
+  E[21] = 200.00 MWh
+  E[22] = 200.00 MWh
+  E[23] = 200.00 MWh
+  E[24] = 200.00 MWh
+
+-----------------------------------------------------------
+OPTIMIZACIONES INTRADIARIAS
+
+-----------------------------------------------------------
+
+>>> t0 = 1 <<<
+E(0) = E(0) inicial = 200.00 MWh
+E_profile_actual[0] antes optimización = 200.00 MWh
+E_profile_actual[1] antes optimización = 200.00 MWh
+
+Decisiones optimizadas:
+  s_da[1] = 0.00 MW
+  b_da[1] = 0.00 MW
+  s_id[1] = 100.00 MW
+  b_id[1] = 0.00 MW
+  c_up[1] = 100.00 MW
+  c_down[1] = 100.00 MW
+  ActUp[1] = 0.00
+  ActDn[1] = 0.00
+  Ingresos ID = 29330.33 €
+
+Balance de energía hora 1:
+  deltaE calculado = -105.15 MWh
+  E[1] nuevo (calculado) = 94.85 MWh
+  E[1] nuevo (optimizado) = 200.00 MWh
+  Diferencia = 105.1525 MWh
+E_profile_actual[1] después optimización = 200.00 MWh
+
+>>> t0 = 2 <<<
+Reconstruyendo E(1) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[1] antes optimización = 94.85 MWh
+E_profile_actual[2] antes optimización = 94.85 MWh
+
+Decisiones optimizadas:
+  s_da[2] = 0.00 MW
+  b_da[2] = 0.00 MW
+  s_id[2] = 100.00 MW
+  b_id[2] = 0.00 MW
+  c_up[2] = 100.00 MW
+  c_down[2] = 100.00 MW
+  ActUp[2] = 0.00
+  ActDn[2] = 0.00
+  Ingresos ID = 15124.80 €
+
+Balance de energía hora 2:
+  deltaE calculado = -105.15 MWh
+  E[2] nuevo (calculado) = -10.30 MWh
+  E[2] nuevo (optimizado) = 94.85 MWh
+  Diferencia = 105.1525 MWh
+E_profile_actual[2] después optimización = 94.85 MWh
+
+>>> t0 = 3 <<<
+Reconstruyendo E(2) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[2] antes optimización = -10.30 MWh
+E_profile_actual[3] antes optimización = -10.30 MWh
+   Optimización FALLÓ
+
+>>> t0 = 4 <<<
+Reconstruyendo E(3) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[3] antes optimización = -10.30 MWh
+E_profile_actual[4] antes optimización = -10.30 MWh
+   Optimización FALLÓ
+
+>>> t0 = 5 <<<
+Reconstruyendo E(4) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[4] antes optimización = -10.30 MWh
+E_profile_actual[5] antes optimización = -10.30 MWh
+   Optimización FALLÓ
+
+>>> t0 = 6 <<<
+Reconstruyendo E(5) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[5] antes optimización = -10.30 MWh
+E_profile_actual[6] antes optimización = -10.30 MWh
+   Optimización FALLÓ
+
+>>> t0 = 7 <<<
+Reconstruyendo E(6) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[6] antes optimización = -65.15 MWh
+E_profile_actual[7] antes optimización = -65.15 MWh
+   Optimización FALLÓ
+
+>>> t0 = 8 <<<
+Reconstruyendo E(7) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[7] antes optimización = -65.15 MWh
+E_profile_actual[8] antes optimización = -65.15 MWh
+   Optimización FALLÓ
+
+>>> t0 = 9 <<<
+Reconstruyendo E(8) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[8] antes optimización = -65.15 MWh
+E_profile_actual[9] antes optimización = -65.15 MWh
+   Optimización FALLÓ
+
+>>> t0 = 10 <<<
+Reconstruyendo E(9) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[9] antes optimización = -65.15 MWh
+E_profile_actual[10] antes optimización = -65.15 MWh
+   Optimización FALLÓ
+
+>>> t0 = 11 <<<
+Reconstruyendo E(10) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[10] antes optimización = -65.15 MWh
+E_profile_actual[11] antes optimización = -65.15 MWh
+   Optimización FALLÓ
+
+>>> t0 = 12 <<<
+Reconstruyendo E(11) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=11: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[11] antes optimización = -65.15 MWh
+E_profile_actual[12] antes optimización = -65.15 MWh
+   Optimización FALLÓ
+
+>>> t0 = 13 <<<
+Reconstruyendo E(12) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=11: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=12: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[12] antes optimización = -65.15 MWh
+E_profile_actual[13] antes optimización = -65.15 MWh
+   Optimización FALLÓ
+
+>>> t0 = 14 <<<
+Reconstruyendo E(13) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=11: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=12: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=13: E=-65.15 + deltaE=95.10 arrow E=29.95 MWh
+    (b_da=100.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[13] antes optimización = 29.95 MWh
+E_profile_actual[14] antes optimización = 29.95 MWh
+   Optimización FALLÓ
+
+>>> t0 = 15 <<<
+Reconstruyendo E(14) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=11: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=12: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=13: E=-65.15 + deltaE=95.10 arrow E=29.95 MWh
+    (b_da=100.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=14: E=29.95 + deltaE=24.65 arrow E=54.60 MWh
+    (b_da=25.92, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[14] antes optimización = 54.60 MWh
+E_profile_actual[15] antes optimización = 54.60 MWh
+
+Decisiones optimizadas:
+  s_da[15] = 0.00 MW
+  b_da[15] = 0.00 MW
+  s_id[15] = 100.00 MW
+  b_id[15] = 0.00 MW
+  c_up[15] = 100.00 MW
+  c_down[15] = 100.00 MW
+  ActUp[15] = 0.00
+  ActDn[15] = 0.00
+  Ingresos ID = -10196.26 €
+
+Balance de energía hora 15:
+  deltaE calculado = -105.15 MWh
+  E[15] nuevo (calculado) = -50.56 MWh
+  E[15] nuevo (optimizado) = 54.60 MWh
+  Diferencia = 105.1525 MWh
+E_profile_actual[15] después optimización = 54.60 MWh
+
+>>> t0 = 16 <<<
+Reconstruyendo E(15) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=11: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=12: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=13: E=-65.15 + deltaE=95.10 arrow E=29.95 MWh
+    (b_da=100.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=14: E=29.95 + deltaE=24.65 arrow E=54.60 MWh
+    (b_da=25.92, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=15: E=54.60 + deltaE=-105.15 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[15] antes optimización = -50.56 MWh
+E_profile_actual[16] antes optimización = -50.56 MWh
+   Optimización FALLÓ
+
+>>> t0 = 17 <<<
+Reconstruyendo E(16) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=11: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=12: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=13: E=-65.15 + deltaE=95.10 arrow E=29.95 MWh
+    (b_da=100.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=14: E=29.95 + deltaE=24.65 arrow E=54.60 MWh
+    (b_da=25.92, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=15: E=54.60 + deltaE=-105.15 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=16: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[16] antes optimización = -50.56 MWh
+E_profile_actual[17] antes optimización = -50.56 MWh
+   Optimización FALLÓ
+
+>>> t0 = 18 <<<
+Reconstruyendo E(17) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=11: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=12: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=13: E=-65.15 + deltaE=95.10 arrow E=29.95 MWh
+    (b_da=100.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=14: E=29.95 + deltaE=24.65 arrow E=54.60 MWh
+    (b_da=25.92, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=15: E=54.60 + deltaE=-105.15 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=16: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=17: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[17] antes optimización = -50.56 MWh
+E_profile_actual[18] antes optimización = -50.56 MWh
+   Optimización FALLÓ
+
+>>> t0 = 19 <<<
+Reconstruyendo E(18) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=11: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=12: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=13: E=-65.15 + deltaE=95.10 arrow E=29.95 MWh
+    (b_da=100.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=14: E=29.95 + deltaE=24.65 arrow E=54.60 MWh
+    (b_da=25.92, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=15: E=54.60 + deltaE=-105.15 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=16: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=17: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=18: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[18] antes optimización = -50.56 MWh
+E_profile_actual[19] antes optimización = -50.56 MWh
+   Optimización FALLÓ
+
+>>> t0 = 20 <<<
+Reconstruyendo E(19) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=11: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=12: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=13: E=-65.15 + deltaE=95.10 arrow E=29.95 MWh
+    (b_da=100.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=14: E=29.95 + deltaE=24.65 arrow E=54.60 MWh
+    (b_da=25.92, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=15: E=54.60 + deltaE=-105.15 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=16: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=17: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=18: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=19: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[19] antes optimización = -50.56 MWh
+E_profile_actual[20] antes optimización = -50.56 MWh
+   Optimización FALLÓ
+
+>>> t0 = 21 <<<
+Reconstruyendo E(20) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=11: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=12: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=13: E=-65.15 + deltaE=95.10 arrow E=29.95 MWh
+    (b_da=100.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=14: E=29.95 + deltaE=24.65 arrow E=54.60 MWh
+    (b_da=25.92, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=15: E=54.60 + deltaE=-105.15 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=16: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=17: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=18: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=19: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=20: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[20] antes optimización = -50.56 MWh
+E_profile_actual[21] antes optimización = -50.56 MWh
+   Optimización FALLÓ
+
+>>> t0 = 22 <<<
+Reconstruyendo E(21) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=11: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=12: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=13: E=-65.15 + deltaE=95.10 arrow E=29.95 MWh
+    (b_da=100.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=14: E=29.95 + deltaE=24.65 arrow E=54.60 MWh
+    (b_da=25.92, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=15: E=54.60 + deltaE=-105.15 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=16: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=17: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=18: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=19: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=20: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=21: E=-50.56 + deltaE=-64.90 arrow E=-115.46 MWh
+    (b_da=0.00, b_id=0.00, s_da=61.72, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[21] antes optimización = -115.46 MWh
+E_profile_actual[22] antes optimización = -115.46 MWh
+   Optimización FALLÓ
+
+>>> t0 = 23 <<<
+Reconstruyendo E(22) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=11: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=12: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=13: E=-65.15 + deltaE=95.10 arrow E=29.95 MWh
+    (b_da=100.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=14: E=29.95 + deltaE=24.65 arrow E=54.60 MWh
+    (b_da=25.92, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=15: E=54.60 + deltaE=-105.15 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=16: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=17: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=18: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=19: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=20: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=21: E=-50.56 + deltaE=-64.90 arrow E=-115.46 MWh
+    (b_da=0.00, b_id=0.00, s_da=61.72, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=22: E=-115.46 + deltaE=0.00 arrow E=-115.46 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[22] antes optimización = -115.46 MWh
+E_profile_actual[23] antes optimización = -115.46 MWh
+   Optimización FALLÓ
+
+>>> t0 = 24 <<<
+Reconstruyendo E(23) desde E(0) = 200.00 MWh:
+  h=1: E=200.00 + deltaE=-105.15 arrow E=94.85 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=2: E=94.85 + deltaE=-105.15 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=3: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=4: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=5: E=-10.30 + deltaE=0.00 arrow E=-10.30 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=6: E=-10.30 + deltaE=-54.85 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=52.16, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=7: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=8: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=9: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=10: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=11: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=12: E=-65.15 + deltaE=0.00 arrow E=-65.15 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=13: E=-65.15 + deltaE=95.10 arrow E=29.95 MWh
+    (b_da=100.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=14: E=29.95 + deltaE=24.65 arrow E=54.60 MWh
+    (b_da=25.92, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=15: E=54.60 + deltaE=-105.15 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=100.00, ActUp=0.00, ActDn=0.00)
+  h=16: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=17: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=18: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=19: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=20: E=-50.56 + deltaE=0.00 arrow E=-50.56 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=21: E=-50.56 + deltaE=-64.90 arrow E=-115.46 MWh
+    (b_da=0.00, b_id=0.00, s_da=61.72, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=22: E=-115.46 + deltaE=0.00 arrow E=-115.46 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+  h=23: E=-115.46 + deltaE=0.00 arrow E=-115.46 MWh
+    (b_da=0.00, b_id=0.00, s_da=0.00, s_id=0.00, ActUp=0.00, ActDn=0.00)
+E_profile_actual[23] antes optimización = -115.46 MWh
+E_profile_actual[24] antes optimización = -115.46 MWh
+   Optimización FALLÓ
+
+SoC final día: -0.2886
+E final: -115.46 MWh
